@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Can U Connect?</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@400;600&family=Lilita+One&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body><div id="hdr"></div>
+<main class="home">
+<div class="brand"><div class="logo"><i class="p1"></i><i class="p2"></i><i class="p2"></i><i class="p1"></i></div><div><div class="title">Can U Connect?</div><div class="muted">Minimax with alpha-beta pruning · 4 heuristics</div></div></div>
+<section class="card" style="width:760px;display:flex;flex-direction:column;gap:16px">
+<div class="modes"><button class="mode sel" data-m="ai"><b>Play vs AI</b><br><span class="muted">You against a heuristic</span></button><button class="mode" data-m="pvp"><b>Player vs Player</b><br><span class="muted">Two players, one PC</span></button></div>
+<div class="row3" id="ai"><label>Opponent heuristic<select id="h"></select></label><label>Search depth: <span id="dv">5</span><input type="range" id="d" min="1" max="8" value="5"></label><label>Who moves first<select id="f"><option value="you">You</option><option value="ai">AI</option></select></label></div>
+<div class="muted" style="font-size:13px">Heuristic and depth apply to Play vs AI only.</div>
+<button class="btn" id="start">Start game</button>
+<div class="more"><div class="between"><b class="lil">More ▾</b><span class="muted">For the assignment</span></div>
+<div class="exp"><div style="flex:1"><b>Assignment experiment</b><br><span class="muted">AI vs AI round-robin, win/loss ratio per heuristic</span></div><label>Games per match<input id="g" type="number" value="100" min="2" max="1000" step="2"></label><button class="btn g" id="run">Run experiment</button></div></div>
+</section>
+<div class="muted" style="font-size:13px">CSE 4383 · Artificial Intelligence and Expert Systems · IUBAT</div>
+</main><script src="js/ui-helpers.js"></script><script src="js/home.js"></script></body></html>

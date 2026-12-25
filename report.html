@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Report · Can U Connect?</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@400;600&family=Lilita+One&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body><div id="hdr"></div>
+<main><section class="card ctl noprint"><label>Depth<select id="dp"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label>
+<label>Games per match<input id="gm" type="number" min="2" max="1000" step="2"></label>
+<button class="btn" id="go">Run experiment</button><button class="btn g" id="cx" hidden>Cancel</button>
+<div id="pg" hidden><div class="muted" id="pt"></div><div class="pbar"><div id="pb"></div></div></div></section>
+<section class="ctl noprint"><button class="btn g" id="csv">Download CSV</button><button class="btn g" id="hcsv">Download human-vs-AI CSV</button><button class="btn g" id="pr">Print report</button><button class="btn g" id="rs">Reset scoreboard</button></section>
+<div id="out" style="display:flex;flex-direction:column;gap:16px"></div></main>
+<script src="js/ui-helpers.js"></script><script src="js/report.js"></script></body></html>
