@@ -47,3 +47,11 @@ ol{margin:6px 0 0;padding-left:22px;max-height:120px;overflow:auto;font-size:14p
 .cards{display:flex;gap:16px}.cards .card{flex:1}.big{font:28px 'Lilita One',sans-serif;color:var(--accent)}
 table{width:100%;border-collapse:collapse}th,td{padding:10px 8px;text-align:left;border-bottom:1px solid var(--border)}th{color:var(--muted)}
 @media print{body{background:#fff;color:#000}header,.noprint{display:none}.card{border:0;background:#fff}th,td{border-color:#999}.big{color:#000}}
+#preview
+{width:448px;height:60px;position:relative}
+#preview i
+{position:absolute;top:4px;width:52px;height:52px;border-radius:50%;opacity:.5;display:none}
+#preview i.p1
+{background:var(--p1)}
+#preview i.p2
+{background:var(--p2)}

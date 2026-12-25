@@ -45,4 +45,15 @@ $('board').onclick=e=>{const c=e.target.closest('.cell');if(c)tryMove(+c.dataset
 document.onkeydown=e=>{if(e.key>='1'&&e.key<='7')tryMove(+e.key-1)};
 $('new').onclick=reset;
 $('dl').onclick=()=>download('game_log.csv',toCSV([['move','player','column'],...log.map((c,i)=>[i+1,nm(i%2?2:1),c+1])]));
+// Hover preview: show a ghost disc above the column under the mouse
+const pv=$('preview').firstElementChild;
+$('board').onmousemove=e=>{
+  const c=e.target.closest('.cell');
+  // hide it when no column is hovered, the AI is thinking, the game is over, or the column is full
+  if(!c||busy||b.isOver()||(AI&&b.current===aiP)||!b.canPlay(+c.dataset.c)){pv.style.display='none';return}
+  pv.className='p'+b.current;              // color of the player whose turn it is
+  pv.style.display='block';
+  pv.style.left=(+c.dataset.c*64+6)+'px';  // each column is 64px wide; the disc is centred in it
+};
+$('board').onmouseleave=()=>pv.style.display='none';
 record();reset();
